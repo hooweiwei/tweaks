@@ -1,0 +1,18 @@
+{
+  "id": "paseo-plus",
+  "name": "Tweaks",
+  "icon": "assets/tweaks.png",
+  "description": "Customize Paseo terminal typography, composer contrast, image paste behavior and window details.",
+  "requirements": {
+    "paseo": ">=0.22.4"
+  },
+  "translations": {
+    "zh-CN": {
+      "name": "Tweaks",
+      "description": "自定义终端排版、输入框对比度、图片粘贴和界面细节。"
+    }
+  },
+  "media": [
+    "assets/preview.png"
+  ]
+}
